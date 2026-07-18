@@ -32,3 +32,4 @@ def items(name:str=None,price:int =0):
     "price":price
   }
 #http://127.0.0.1:8000/items?name=icecream&price=50
+ 
